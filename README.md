@@ -80,11 +80,7 @@ cd backend
 npm install
 ```
 
-In `src/app.js`, replace the MongoDB connection string with your own:
-
-```js
-await mongoose.connect("your_mongodb_connection_string_here");
-```
+Copy `backend/.env.example` to `backend/.env` and set `MONGODB_URI` to your own MongoDB connection string. The `.env` file is ignored by Git and must never be committed.
 
 Start the backend:
 
